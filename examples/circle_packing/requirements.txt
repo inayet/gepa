@@ -37,7 +37,7 @@ openpyxl==3.1.5
 # Web & APIs
 fastapi==0.121.1
 beautifulsoup4==4.13.5
-scrapy==2.13.3
+scrapy==2.20.0
 sqlalchemy==2.0.44
 
 # Visualization
